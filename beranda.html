@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tirta</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .top-bar {
+      background-color: #800049;
+      color: white;
+      display: flex;
+      justify-content: flex-end;
+      padding: 5px 30px;
+      font-size: 14px;
+    }
+
+    .top-bar a {
+      color: white;
+      margin-left: 20px;
+      text-decoration: none;
+    }
+
+    .top-bar a.btn {
+      background: orange;
+      padding: 5px 10px;
+      border-radius: 15px;
+      font-weight: bold;
+    }
+
+    
+    .navbar {
+      background-color: #9e00b3;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 30px;
+    }
+
+    .navbar .logo {
+      color: white;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+
+    .navbar ul li {
+      margin-left: 25px;
+    }
+
+    .navbar ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="top-bar">
+    <a href="beranda.html">Home</a>
+    <a href="porto.html">Profil Saya</a>
+    <a href="#">Hobi</a>
+  </div>
+
+
+  <div class="navbar">
+    <div class="logo">Beranda</div>
+  </div>
+<table>
+  <tr>
+    <th colspan="2">Nama</th>
+    <th>hobi</th>
+  </tr>
+  <tr>
+    <td>nopal</td>
+    <td>pandji</td>
+    <td>mancing</td>
+  </tr>
+  <tr>
+    <td>tirta</td>
+    <td>hikmal</td>
+    <td>turu</td>
+  </tr>
+</table>
+
+<style>
+  table {
+    border-collapse: collapse;
+    width: 60%; 
+    font-size: 18px; 
+  }
+  th, td {
+    border: 1px solid black;
+    padding: 10px; 
+    text-align: center;
+  }
+</style>
+<body>
+  <form>
+    <p> Nama : <input type="text" placeholder="Rawr" name="nama"> </p>
+    <p>
+      jenis kelamin :
+        <input type="radio" name="gender" value="1" /> laki laki
+        <input type="radio" name="gender" value="1" checked/> perempuan
+    </p>
+    <p>
+      Program Studi :
+      <select name="progdi">
+        <option value="Ti">Teknik Informatika</option>
+        <option value="Si">Sistem Informasi</option>
+        <option value="ilkom">Ilmu komunikasi</option>
+      </select>
+    </p>
+    <p>
+      Pertanyaan :
+      <textarea rows="5" cols="10" placeholder="silahkan isi"></textarea>
+    </p>
+    <p>
+      <input type="checkbox" name="konfirmasi" checked />
+      saya setuju
+    </p>
+    <button type="submit" name="">simpanse</button>
+  
+  </form>
+</body>
+
+</body>
+</html>
